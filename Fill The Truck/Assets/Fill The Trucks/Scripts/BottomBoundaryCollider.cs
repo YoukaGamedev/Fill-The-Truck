@@ -7,6 +7,9 @@ public class BottomBoundaryCollider : MonoBehaviour {
 
     public TextMesh availableBalls;
     public Slider comboSlider;
+
+    public int playerScore; // drag dari inspector atau set dari script lain
+
     
     void OnTriggerEnter2D(Collider2D col) {
         if(Vars.comboMultiplier != 1) {
@@ -26,7 +29,9 @@ public class BottomBoundaryCollider : MonoBehaviour {
         Destroy(col.gameObject);
     }
 
-    private void GameOver() {
-        GameObject.Find("GameManager").GetComponent<Menus> ().ShowGameOverMenu();
+    private void GameOver()
+    {
+        GameObject.Find("GameManager").GetComponent<Menus>().ShowGameOverMenu();
+        ScoreManagerGINVO.Instance.SubmitPlayerScore(playerScore);
     }
 }

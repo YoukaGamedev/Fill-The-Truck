@@ -27,6 +27,7 @@ public class TruckScoreCalculator : MonoBehaviour {
         score += multiplier * Vars.comboMultiplier; 
         scoreText.text = "+" + score;
 
+
         Vars.score += multiplier * Vars.comboMultiplier;
         totalScore.text = "" + Vars.score;
 
