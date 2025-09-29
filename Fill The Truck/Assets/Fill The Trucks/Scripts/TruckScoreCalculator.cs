@@ -9,7 +9,7 @@ public class TruckScoreCalculator : MonoBehaviour {
     public TextMesh multiplierText;
     public Slider comboSlider;
     public int multiplier = 1;
-    private int score = 0;
+    public int score = 0;
     public TextMesh scoreText;
     public TextMesh totalScore;
     public TextMesh level;
