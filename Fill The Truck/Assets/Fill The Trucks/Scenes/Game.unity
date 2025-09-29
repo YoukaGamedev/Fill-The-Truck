@@ -1969,6 +1969,7 @@ MonoBehaviour:
   multiplierText: {fileID: 204378080}
   comboSlider: {fileID: 826630930}
   multiplier: 1
+  score: 0
   scoreText: {fileID: 2096759313}
   totalScore: {fileID: 200444769}
   level: {fileID: 700735601}
@@ -2113,6 +2114,7 @@ MonoBehaviour:
   multiplierText: {fileID: 1209072016}
   comboSlider: {fileID: 826630930}
   multiplier: 1
+  score: 0
   scoreText: {fileID: 856804009}
   totalScore: {fileID: 200444769}
   level: {fileID: 700735601}
@@ -4805,8 +4807,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.000057221, y: -123}
-  m_SizeDelta: {x: 166.7788, y: 35.1317}
+  m_AnchoredPosition: {x: 0.000061035, y: -408}
+  m_SizeDelta: {x: 394.4772, y: 75.1328}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &810313055
 MonoBehaviour:
@@ -6335,6 +6337,7 @@ MonoBehaviour:
   multiplierText: {fileID: 507979766}
   comboSlider: {fileID: 826630930}
   multiplier: 1
+  score: 0
   scoreText: {fileID: 1619061793}
   totalScore: {fileID: 200444769}
   level: {fileID: 700735601}
@@ -8650,7 +8653,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 10102, guid: 0000000000000000e000000000000000, type: 0}
-    m_FontSize: 24
+    m_FontSize: 40
     m_FontStyle: 1
     m_BestFit: 0
     m_MinSize: 0
