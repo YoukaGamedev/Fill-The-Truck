@@ -7,7 +7,7 @@ public class BottomBoundaryCollider : MonoBehaviour {
 
     public TextMesh availableBalls;
     public Slider comboSlider;
-    private int score = 0;
+    public TruckScoreCalculator truckScoreCalculator;
 
     
     void OnTriggerEnter2D(Collider2D col) {
@@ -31,6 +31,6 @@ public class BottomBoundaryCollider : MonoBehaviour {
     private void GameOver()
     {
         GameObject.Find("GameManager").GetComponent<Menus>().ShowGameOverMenu();
-        ScoreManagerGINVO.Instance.SubmitPlayerScore(score);
+        ScoreManagerGINVO.Instance.SubmitPlayerScore(truckScoreCalculator.score);
     }
 }
