@@ -1969,6 +1969,7 @@ MonoBehaviour:
   multiplierText: {fileID: 204378080}
   comboSlider: {fileID: 826630930}
   multiplier: 1
+  score: 0
   scoreText: {fileID: 2096759313}
   totalScore: {fileID: 200444769}
   level: {fileID: 700735601}
@@ -2113,6 +2114,7 @@ MonoBehaviour:
   multiplierText: {fileID: 1209072016}
   comboSlider: {fileID: 826630930}
   multiplier: 1
+  score: 0
   scoreText: {fileID: 856804009}
   totalScore: {fileID: 200444769}
   level: {fileID: 700735601}
@@ -4390,7 +4392,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: f14e98cd8ca57f548afe4db5979c3212, type: 3}
   m_Resource: {fileID: 8300000, guid: f14e98cd8ca57f548afe4db5979c3212, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
@@ -6335,6 +6337,7 @@ MonoBehaviour:
   multiplierText: {fileID: 507979766}
   comboSlider: {fileID: 826630930}
   multiplier: 1
+  score: 0
   scoreText: {fileID: 1619061793}
   totalScore: {fileID: 200444769}
   level: {fileID: 700735601}
@@ -6819,7 +6822,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1080, y: 1920}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
